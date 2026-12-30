@@ -1,0 +1,154 @@
+{
+  "name": "Hyperion Mihon Extensions",
+  "badgeLabel": "HYP",
+  "signingKey": "9add655a78e96c4ec7a53ef89dccb557cb5d767489fac5e785d671a5a75d4da2",
+  "contact": {
+    "website": "https://github.com/HyperionHXH/Mihon-Extensions",
+    "discord": null
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "Ikanmh",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.ikanmh",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.ikanmh-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/ikanmh/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.ikanmh-v1.6.3.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8826152585666516354",
+            "name": "漫小肆韓漫",
+            "language": "zh",
+            "homeUrl": "https://ikanmh.xyz",
+            "mirrorUrls": [
+              "https://ikanmh.xyz",
+              "https://ikanmh.cc",
+              "https://www.jjmhw12.top"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ikmmh",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.ikmmh",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.ikmmh-v1.6.5.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/ikmmh/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.ikmmh-v1.6.5.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106005",
+        "versionName": "1.6.5",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1793919771803569726",
+            "name": "爱看漫",
+            "language": "zh",
+            "homeUrl": "https://ymcdnyfqdapp.ikmmh.com"
+          }
+        ]
+      },
+      {
+        "name": "Jinman Tiantang",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.jinmantiantang",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.jinmantiantang-v1.6.66.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/jinmantiantang/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.jinmantiantang-v1.6.66.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6286738698187452081",
+            "name": "禁漫天堂",
+            "language": "zh",
+            "homeUrl": "https://18comic.vip",
+            "mirrorUrls": [
+              "https://18comic.vip",
+              "https://18comic.ink",
+              "https://jmcomic-zzz.one",
+              "https://jmcomic-zzz.org"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Longjinman",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.longjinman",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.longjinman-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/longjinman/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.longjinman-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1967300925218548785",
+            "name": "龙禁漫",
+            "language": "zh",
+            "homeUrl": "https://long52.com",
+            "mirrorUrls": [
+              "https://long52.com",
+              "https://long92.org",
+              "https://long91.xyz",
+              "https://long91.org",
+              "https://long91.com",
+              "https://long7.org",
+              "https://long5.org",
+              "https://longjm.org",
+              "https://52longjm.com",
+              "https://long9.xyz",
+              "https://long6.xyz",
+              "https://long82.com",
+              "https://long81.com",
+              "https://long7.xyz",
+              "https://longjm.com"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "WNACG",
+        "packageName": "eu.kanade.tachiyomi.extension.zh.wnacg",
+        "resources": {
+          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.wnacg-v1.6.9.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/wnacg/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.wnacg-v1.6.9.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106009",
+        "versionName": "1.6.9",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6551136894818591762",
+            "name": "紳士漫畫",
+            "language": "zh",
+            "homeUrl": "https://www.cloudwn.shop",
+            "mirrorUrls": [
+              "https://www.cloudwn.shop",
+              "https://www.wnmanga.shop",
+              "https://www.wnacg.buzz",
+              "https://www.wnacg.site",
+              "https://www.wn01.cfd",
+              "https://www.wnacg.com"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
