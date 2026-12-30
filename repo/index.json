@@ -9,53 +9,6 @@
   "extensionList": {
     "extensions": [
       {
-        "name": "Ikanmh",
-        "packageName": "eu.kanade.tachiyomi.extension.zh.ikanmh",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.ikanmh-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/ikanmh/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/0a06b5f-3/tachiyomi-zh.ikanmh-v1.6.3.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8826152585666516354",
-            "name": "漫小肆韓漫",
-            "language": "zh",
-            "homeUrl": "https://ikanmh.xyz",
-            "mirrorUrls": [
-              "https://ikanmh.xyz",
-              "https://ikanmh.cc",
-              "https://www.jjmhw12.top"
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Ikmmh",
-        "packageName": "eu.kanade.tachiyomi.extension.zh.ikmmh",
-        "resources": {
-          "apkUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.ikmmh-v1.6.5.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/keiyoushi/extensions-source@main/src/zh/ikmmh/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/keiyoushi/extensions/releases/download/19bb42f-2/tachiyomi-zh.ikmmh-v1.6.5.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1793919771803569726",
-            "name": "爱看漫",
-            "language": "zh",
-            "homeUrl": "https://ymcdnyfqdapp.ikmmh.com"
-          }
-        ]
-      },
-      {
         "name": "Jinman Tiantang",
         "packageName": "eu.kanade.tachiyomi.extension.zh.jinmantiantang",
         "resources": {
